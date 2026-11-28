@@ -1,0 +1,9 @@
+/target/
+/bin/
+/.settings/
+/.project
+/.classpath
+*.launch
+.env
+.env.*
+.DS_Store
